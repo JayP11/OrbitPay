@@ -1,0 +1,30 @@
+{
+  "name": "orbitpay-backend",
+  "version": "1.0.0",
+  "description": "OrbitPay Backend API",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest",
+    "migrate": "sequelize-cli db:migrate",
+    "seed": "sequelize-cli db:seed:all"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "@aptos-labs/ts-sdk": "^1.20.0",
+    "pg": "^8.11.3",
+    "sequelize": "^6.35.0",
+    "graphql": "^16.8.1",
+    "apollo-server-express": "^3.13.0",
+    "merkletreejs": "^0.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  }
+}
